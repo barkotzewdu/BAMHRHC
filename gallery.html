@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Life at Born Again | Born Again Mental Health Rehab</title>
+  <meta name="description" content="Photos of life at Born Again Mental Health Rehabilitation &amp; Healing Charity Association: residents, community gatherings, children, and vocational training in Addis Ababa." />
+  <link rel="icon" href="Logo/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Born Again Mental Health Rehab home">
+        <img src="Logo/logo.jpg" alt="Born Again Mental Health Rehab logo" class="brand-logo" />
+        <span class="brand-text">
+          <strong>Born Again</strong>
+          <small>Mental Health Rehab</small>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Our Programs</a>
+        <a href="index.html#impact">Our Impact</a>
+        <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+        <a href="index.html#support">Get Involved</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#support" class="btn btn-orange btn-sm">Donate</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="gallery-hero">
+    <div class="hero-shape shape-one"></div>
+    <div class="hero-shape shape-two"></div>
+    <div class="container gallery-hero-inner">
+      <span class="hero-badge">Photo Gallery</span>
+      <h1>Life at <span>Born Again.</span></h1>
+      <p>A glimpse into the people, places, and small everyday victories behind our work in Addis Ababa — moments of care, learning, and community.</p>
+      <div class="gallery-meta">
+        <span>&#128247; 11 photographs</span>
+        <span>&#10084; Residents &amp; staff</span>
+        <span>&#9997; Vocational training</span>
+      </div>
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,40 C360,90 1080,0 1440,50 L1440,90 L0,90 Z" fill="#ffffff"></path>
+    </svg>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Our Story in Pictures</span>
+        <h2>Moments of hope, recovery &amp; community.</h2>
+        <p>Every photo tells part of a larger story: dignity restored, skills learned, and lives rebuilt together.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter photos by category">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All photos <span class="count">11</span></button>
+        <button class="filter-btn" type="button" data-filter="training" aria-pressed="false">Vocational training <span class="count">5</span></button>
+        <button class="filter-btn" type="button" data-filter="residents" aria-pressed="false">Life at the center <span class="count">3</span></button>
+        <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">Community <span class="count">2</span></button>
+        <button class="filter-btn" type="button" data-filter="children" aria-pressed="false">Children <span class="count">1</span></button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <figure class="gallery-item is-wide" data-category="residents" data-caption="Residents gathered outside the center">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Residents gathered outside the center">
+            <img src="images/D%20(1).jpg" alt="A group of women residents posing together outside the center" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Life at the Center</span><strong>Residents gathered outside the center</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item is-wide" data-category="community" data-caption="Residents, staff and families celebrating together">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Residents, staff and families celebrating together">
+            <img src="images/D%20(2).jpg" alt="A large group of residents, staff and children raising their hands in celebration" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Community</span><strong>Residents, staff and families celebrating together</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="training" data-caption="Learning a craft: sewing training">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Learning a craft, sewing training">
+            <img src="images/W%20(1).jpg" alt="A young woman learning to sew at a sewing machine" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Learning a craft: sewing training</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="residents" data-caption="Residents outside the center">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Residents outside the center">
+            <img src="images/W%20(2).jpg" alt="A group of male residents standing and seated outside a building" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Life at the Center</span><strong>Residents outside the center</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="community" data-caption="A holiday celebration with residents">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: A holiday celebration with residents">
+            <img src="images/W%20(3).jpg" alt="A group of women residents holding white paper crosses during a celebration" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Community</span><strong>A holiday celebration with residents</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="residents" data-caption="A moment of togetherness">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: A moment of togetherness">
+            <img src="images/W%20(4).jpg" alt="Residents seated together at an outdoor community gathering" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Life at the Center</span><strong>A moment of togetherness</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="children" data-caption="The children of Born Again">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: The children of Born Again">
+            <img src="images/W%20(5).jpg" alt="A group of young children standing together and smiling" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Children</span><strong>The children of Born Again</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="training" data-caption="Inside the tailoring workshop">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Inside the tailoring workshop">
+            <img src="images/W%20(6).jpg" alt="Women working at sewing machines in a bright blue tailoring workshop" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Inside the tailoring workshop</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="training" data-caption="Practicing with the sewing machine">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Practicing with the sewing machine">
+            <img src="images/W%20(7).jpg" alt="A woman sewing bright red fabric on a sewing machine" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Practicing with the sewing machine</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="training" data-caption="Focused on the craft">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Focused on the craft">
+            <img src="images/W%20(8).jpg" alt="A woman carefully guiding fabric through a sewing machine" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Focused on the craft</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="training" data-caption="Building skills for independent living">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Building skills for independent living">
+            <img src="images/W%20(9).jpg" alt="A woman sewing at a machine with other trainees working behind her" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Building skills for independent living</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+      </div>
+      <p class="gallery-note">Photographs courtesy of Born Again Mental Health Rehabilitation &amp; Healing Charity Association. Click any photo to view it full size.</p>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CTA ============ -->
+  <section class="section gallery-cta">
+    <div class="container">
+      <span class="eyebrow">Be Part of the Story</span>
+      <h2>Help us create more moments like these.</h2>
+      <p>Every meal, every class, and every reunion is made possible by people who choose to stand with our residents.</p>
+      <div class="btn-row">
+        <a href="index.html#support" class="btn btn-orange">Support Our Work</a>
+        <a href="index.html#contact" class="btn btn-white" style="color:var(--blue-dark)">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand-footer">
+            <img src="Logo/logo.jpg" alt="Born Again Mental Health Rehab logo" class="brand-logo" />
+            <span class="brand-text">
+              <strong>Born Again</strong>
+              <small>Mental Health Rehab</small>
+            </span>
+          </a>
+          <p>A non-profit, non-religious humanitarian association in Addis Ababa, dedicated to rescuing, treating, and reintegrating people living with severe mental illness.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/bornagainrehab/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12C23 5.92487 18.0751 0.999996 12 0.999996C5.92488 0.999996 1 5.92487 1 12C1 17.1588 4.55146 21.4874 9.34266 22.6761V15.3614H7.07438V12H9.34266V10.5516C9.34266 6.80751 11.037 5.07215 14.7128 5.07215C15.4096 5.07215 16.6121 5.20877 17.104 5.34544V8.39261C16.8444 8.36529 16.3935 8.3516 15.8332 8.3516C14.0295 8.3516 13.3326 9.03484 13.3326 10.8112V12H16.9256L16.3084 15.3614H13.3326V22.9194C18.7792 22.2616 23 17.624 23 12Z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@bornagainmentalhealthrehab" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.8142 5.41679C20.6763 5.64906 21.3541 6.32675 21.5832 7.18581C22 8.74483 22 11.9997 22 11.9997C22 11.9997 22 15.2545 21.5832 16.8136C21.3509 17.6757 20.6733 18.3535 19.8142 18.5825C18.2551 18.9993 12 18.9993 12 18.9993C12 18.9993 5.74801 18.9993 4.18581 18.5825C3.32358 18.3502 2.64588 17.6726 2.4168 16.8136C2 15.2545 2 11.9997 2 11.9997C2 11.9997 2 8.74483 2.4168 7.18581C2.64907 6.32358 3.32676 5.64588 4.18581 5.41679C5.74801 5 12 5 12 5C12 5 18.2551 5 19.8142 5.41679ZM15.1961 11.9992L10.0004 14.9994V8.99883L15.1961 11.9992Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/born_again_mhrahca" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@born_again_rehab" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.9453 8.68918V15.6727C15.9453 19.1598 13.1048 22.0004 9.6177 22.0004C8.27369 22.0004 7.01685 21.5717 5.99251 20.8525C4.35796 19.7047 3.29004 17.8085 3.29004 15.6727C3.29004 12.1783 6.12333 9.34505 9.6104 9.34505C9.90101 9.34505 10.1843 9.36685 10.4676 9.40318V12.9121H10.4386C10.3151 12.8758 10.1843 12.8394 10.0536 12.8177H9.9954C9.86466 12.8032 9.74114 12.7813 9.60309 12.7813C8.00491 12.7813 6.70448 14.0817 6.70448 15.6799C6.70448 17.2782 8.00491 18.5786 9.60309 18.5786C11.2014 18.5786 12.5018 17.2782 12.5018 15.6799V2.00037H15.938C15.938 2.29822 15.9671 2.58881 16.0179 2.87213C16.2649 4.1798 17.035 5.30584 18.1175 6.01053C18.873 6.50452 19.7593 6.78785 20.7182 6.78785V10.2241C18.9416 10.2241 17.288 9.65222 15.9453 8.68918Z"/></svg>
+            </a>
+            <a href="https://t.me/bornrehab" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.0039 12.0046C23.0039 18.0797 18.079 23.0046 12.0039 23.0046C5.92877 23.0046 1.00391 18.0797 1.00391 12.0046C1.00391 5.92945 5.92877 1.00458 12.0039 1.00458C18.079 1.00458 23.0039 5.92945 23.0039 12.0046ZM12.3886 9.11945C11.317 9.56824 9.18291 10.4933 5.97725 11.8855C5.46434 12.0961 5.18957 12.2976 5.16209 12.4991C5.12153 12.8399 5.548 12.9722 6.12331 13.1507C6.19754 13.1738 6.27426 13.1976 6.35277 13.2227C6.92063 13.4059 7.67167 13.6165 8.06551 13.6257C8.42271 13.6349 8.81655 13.4883 9.25618 13.1861C12.2512 11.1619 13.7899 10.1361 13.8907 10.1178C13.9639 10.0995 14.0555 10.0812 14.1196 10.1361C14.1837 10.1911 14.1837 10.301 14.1746 10.3284C14.1309 10.5105 12.3441 12.1693 11.531 12.9241C11.3216 13.1186 11.1767 13.253 11.1429 13.2868C11.057 13.3752 10.9696 13.459 10.8855 13.5395C10.3597 14.0427 9.96521 14.4203 10.9048 15.0362C11.332 15.3182 11.6765 15.5532 12.0158 15.7847C12.4258 16.0645 12.8282 16.339 13.3594 16.6848C13.4846 16.767 13.6044 16.8523 13.7213 16.9354C14.1776 17.26 14.5893 17.5529 15.0996 17.5091C15.3927 17.4817 15.695 17.2069 15.8507 16.3826C16.217 14.4409 16.9315 10.2185 17.0963 8.47832C17.1146 8.33178 17.0963 8.13944 17.078 8.04785C17.0597 7.95626 17.0322 7.83719 16.9223 7.7456C16.7849 7.63569 16.5834 7.61737 16.4918 7.61737C16.0797 7.62653 15.4385 7.84635 12.3886 9.11945Z"/></svg>
+            </a>
+            <a href="https://et.linkedin.com/company/born-again-mental-health-rehabilitation-healing-charity-associations" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://linktr.ee/bornagainrehab" target="_blank" rel="noopener" aria-label="Linktree" title="Linktree">
+              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="m15.7603 6.829 4.6725-4.80317 2.712 2.77734-4.9012 4.67248h6.8944v3.85565h-6.9271l4.9339 4.7922-2.712 2.7229-6.6983-6.731-6.69829 6.731-2.712-2.712 4.93387-4.7923h-6.92703v-3.86645h6.89436l-4.9012-4.67248 2.712-2.77734 4.67249 4.80317v-6.829h4.0516zm-4.0516 12.0243h4.0516v9.1489h-4.0516z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li><span class="c-icon">&#9742;</span> <a href="tel:+251901333330">+251 90 133 3330</a></li>
+            <li><span class="c-icon">&#9993;</span> <a href="mailto:bornagainrehab@gmail.com">bornagainrehab@gmail.com</a></li>
+            <li><span class="c-icon">&#9906;</span> Kara / Wesen area, Yeka Sub-city (Woreda 12), Addis Ababa, Ethiopia</li>
+          </ul>
+          <h4 class="mt">Follow &amp; Support</h4>
+          <ul class="contact-list">
+            <li><a href="https://linktr.ee/bornagainrehab" target="_blank" rel="noopener">linktr.ee/bornagainrehab</a></li>
+            <li>telebirr / Tel: <a href="tel:+251901333330">0901333330</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-bank">
+          <h4>Bank Accounts &amp; Support</h4>
+          <ul class="bank-list">
+            <li><span>CBE</span><strong>1000191092997</strong><em>CBETETTS</em></li>
+            <li><span>Awash</span><strong>01304463028100</strong><em>AWINETAA</em></li>
+            <li><span>Abyssinia Bank</span><strong>60083018</strong></li>
+            <li><span>Dashen</span><strong>0120232415011</strong><em>DASHETAA</em></li>
+            <li><span>Berhan</span><strong>1601310013232</strong><em>BERBETAA</em></li>
+            <li><span>Oromia Bank</span><strong>4108564/3001/0</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-sources">
+        <strong>Sources &amp; further reading:</strong>
+        <a href="https://et.linkedin.com/company/born-again-mental-health-rehabilitation-healing-charity-associations" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.opencounseling.com/ethiopia/addis-ababa/counseling-agency/born-again-mental-health-rehabilitation-and-healing-charity-association" target="_blank" rel="noopener">OpenCounseling</a>
+        <a href="https://www.youtube.com/@bornagainmentalhealthrehab" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.facebook.com/bornagainrehab/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://linktr.ee/bornagainrehab" target="_blank" rel="noopener">Linktree</a>
+        <span>Impact figures reflect information published by the organization and may change over time.</span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Born Again Mental Health Rehabilitation &amp; Healing Charity Association. All rights reserved.</p>
+        <p>Made with care in Addis Ababa, Ethiopia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close photo viewer">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="lb-figure">
+      <img id="lbImage" src="" alt="" />
+      <figcaption>
+        <span class="lb-caption-text" id="lbCaption"></span>
+        <span class="lb-counter" id="lbCounter"></span>
+      </figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
