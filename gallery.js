@@ -107,4 +107,9 @@
       step(1);
     }
   });
+
+  // Refresh an open lightbox when the language changes.
+  document.addEventListener('bamhrhc:languagechange', function () {
+    if (!lightbox.hidden) showCurrent();
+  });
 })();

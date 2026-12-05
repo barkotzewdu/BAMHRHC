@@ -33,6 +33,10 @@
         <a href="index.html#support">Get Involved</a>
         <a href="index.html#contact">Contact</a>
         <a href="index.html#support" class="btn btn-orange btn-sm">Donate</a>
+        <div class="lang-switch" role="group" aria-label="Language / ቋንቋ">
+          <button type="button" class="lang-btn" data-lang="am" aria-pressed="false">አማርኛ</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+        </div>
       </nav>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -50,7 +54,7 @@
       <h1>Life at <span>Born Again.</span></h1>
       <p>A glimpse into the people, places, and small everyday victories behind our work in Addis Ababa — moments of care, learning, and community.</p>
       <div class="gallery-meta">
-        <span>&#128247; 11 photographs</span>
+        <span>&#128247; 14 photographs</span>
         <span>&#10084; Residents &amp; staff</span>
         <span>&#9997; Vocational training</span>
       </div>
@@ -70,11 +74,11 @@
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filter photos by category">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All photos <span class="count">11</span></button>
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All photos <span class="count">14</span></button>
         <button class="filter-btn" type="button" data-filter="training" aria-pressed="false">Vocational training <span class="count">5</span></button>
         <button class="filter-btn" type="button" data-filter="residents" aria-pressed="false">Life at the center <span class="count">3</span></button>
         <button class="filter-btn" type="button" data-filter="community" aria-pressed="false">Community <span class="count">2</span></button>
-        <button class="filter-btn" type="button" data-filter="children" aria-pressed="false">Children <span class="count">1</span></button>
+        <button class="filter-btn" type="button" data-filter="children" aria-pressed="false">Children <span class="count">4</span></button>
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
@@ -174,6 +178,33 @@
             <img src="images/W%20(9).jpg" alt="A woman sewing at a machine with other trainees working behind her" loading="lazy" />
             <span class="gallery-shade"></span>
             <span class="gallery-caption"><span class="gallery-tag">Vocational Training</span><strong>Building skills for independent living</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="children" data-caption="Learning together in the children's room">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Learning together in the children's room">
+            <img src="images/k%20(1).jpg" alt="A caregiver and young children learning together on a colorful mat" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Children</span><strong>Learning together in the children's room</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="children" data-caption="Story time with the children">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Story time with the children">
+            <img src="images/k%20(2).jpg" alt="A group of children gathered with books in the nursery room" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Children</span><strong>Story time with the children</strong></span>
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </button>
+        </figure>
+
+        <figure class="gallery-item" data-category="children" data-caption="Two young friends in the nursery">
+          <button class="gallery-trigger" type="button" aria-label="View larger image: Two young friends in the nursery">
+            <img src="images/k%20(3).jpg" alt="Two young boys looking at the camera while learning together" loading="lazy" />
+            <span class="gallery-shade"></span>
+            <span class="gallery-caption"><span class="gallery-tag">Children</span><strong>Two young friends in the nursery</strong></span>
             <span class="gallery-zoom" aria-hidden="true">+</span>
           </button>
         </figure>
@@ -294,5 +325,6 @@
 
   <script src="script.js"></script>
   <script src="gallery.js"></script>
+  <script src="i18n.js"></script>
 </body>
 </html>
